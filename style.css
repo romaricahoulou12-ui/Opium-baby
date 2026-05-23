@@ -1,0 +1,156 @@
+/* ── Reset ── */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+   body {
+    background-color: #0a0a0a;
+    background-image: url("image/i am music.jpg");
+    background-size: cover;       /* l'image couvre tout l'écran */
+    background-position: center;  /* centrée */
+    background-attachment: fixed; /* reste fixe quand tu scrolles */
+    background-repeat: no-repeat;
+}
+}
+
+/* ── Header ── */
+header {
+    text-align: center;
+    padding: 60px 20px 30px;
+    background: #0a0a0a;
+    border-bottom: 1px solid #1f1f1f;
+}
+
+header h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 72px;
+    letter-spacing: 0.15em;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+header p {
+    font-size: 13px;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: #555;
+    margin-top: 6px;
+}
+
+/* ── Nav horizontal ── */
+nav {
+    background-color: #111111;
+    border-bottom: 1px solid #1f1f1f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+}
+
+nav ul li a {
+    display: block;
+    text-decoration: none;
+    color: #666;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 16px 22px;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    right: 50%;
+    height: 1px;
+    background: #ffffff;
+    transition: left 0.25s ease, right 0.25s ease;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+}
+
+nav ul li a:hover::after {
+    left: 0;
+    right: 0;
+}
+
+nav ul li a.active {
+    color: #ffffff;
+}
+
+nav ul li a.active::after {
+    left: 0;
+    right: 0;
+}
+
+/* ── Main layout ── */
+main {
+    display: flex;
+    flex: 1;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 50px 24px;
+    gap: 40px;
+}
+
+/* ── Aside ── */
+aside {
+    width: 200px;
+    flex-shrink: 0;
+    border-right: 1px solid #1f1f1f;
+    padding-right: 30px;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #333;
+}
+
+/* ── Section / Article ── */
+section {
+    flex: 1;
+}
+
+article h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+    letter-spacing: 0.1em;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+article p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #888;
+    max-width: 640px;
+}
+
+/* ── Footer ── */
+footer {
+    border-top: 1px solid #1f1f1f;
+    padding: 16px 24px;
+    background: #0a0a0a;
+}
+
+footer marquee {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #333;
+}
